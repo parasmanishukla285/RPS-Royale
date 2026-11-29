@@ -1,0 +1,441 @@
+
+:root {
+    --background: #f8f7fc;
+    --surface: #ffffff;
+    --lavender: #e9e3f7;
+    --purple: #8976b5;
+    --purple-dark: #66518f;
+    --text: #292536;
+    --muted: #928da0;
+    --border: #eeeaf5;
+    --green: #6c9b83;
+    --red: #c47d87;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: "DM Sans", sans-serif;
+    min-height: 100vh;
+    padding: 30px 18px;
+}
+
+button {
+    font: inherit;
+}
+
+.app {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* HEADER */
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0 28px;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    text-decoration: none;
+    color: var(--text);
+    font-family: "Manrope", sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand span {
+    color: var(--purple);
+}
+
+.game-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.game-label span {
+    color: var(--purple);
+    padding: 0 5px;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 55px 15px 28px;
+}
+
+.eyebrow,
+.section-heading {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--purple);
+}
+
+.hero h1 {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(38px, 7vw, 58px);
+    font-weight: 800;
+    letter-spacing: -3px;
+    margin: 12px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.subtitle {
+    font-size: 14px;
+    color: var(--muted);
+}
+
+/* SCOREBOARD */
+
+.scoreboard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    margin: 15px 0 30px;
+}
+
+.score-card {
+    min-width: 100px;
+    text-align: center;
+}
+
+.score-label {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.score-card strong {
+    font-family: "Manrope", sans-serif;
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.score-divider {
+    font-size: 22px;
+    color: #c4bdd5;
+    margin-top: 12px;
+}
+
+/* BATTLE AREA */
+
+.battle-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 30px 15px;
+    box-shadow: 0 10px 35px rgba(63, 47, 90, 0.035);
+}
+
+.player-side {
+    text-align: center;
+    flex: 1;
+}
+
+.side-heading {
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: var(--muted);
+}
+
+.hand-display {
+    height: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+    color: var(--purple);
+}
+
+.placeholder {
+    font-family: "Manrope", sans-serif;
+    font-size: 60px;
+    font-weight: 400;
+    color: #d9d2e7;
+}
+
+.hand-display svg {
+    width: 95px;
+    height: 95px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.choice-name {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.versus {
+    color: #c3b9d6;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* RESULT */
+
+.result-box {
+    text-align: center;
+    padding: 27px 10px;
+    min-height: 105px;
+}
+
+.result-box h2 {
+    font-family: "Manrope", sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.result-box p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.result-box.win h2 {
+    color: var(--green);
+}
+
+.result-box.lose h2 {
+    color: var(--red);
+}
+
+.result-box.draw h2 {
+    color: var(--purple);
+}
+
+/* CHOICES */
+
+.choices-section {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.choice-btn {
+    position: relative;
+    width: 145px;
+    height: 155px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.choice-btn:hover {
+    transform: translateY(-5px);
+    border-color: #c9bce4;
+    background: #fcfaff;
+    box-shadow: 0 10px 25px rgba(85, 66, 120, 0.08);
+}
+
+.choice-btn:active {
+    transform: scale(0.97);
+}
+
+.choice-art {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--purple);
+}
+
+.choice-art svg {
+    width: 67px;
+    height: 67px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: 0.25s ease;
+}
+
+.choice-btn:hover .choice-art svg {
+    transform: scale(1.08);
+}
+
+.choice-btn > span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.choice-btn small {
+    position: absolute;
+    top: 12px;
+    right: 14px;
+    font-size: 9px;
+    color: #c9bfdc;
+}
+
+/* STATS */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 65px;
+    padding: 35px 10px 20px;
+    margin-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-item span {
+    font-family: "Manrope", sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.stat-item p {
+    margin-top: 4px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+}
+
+/* RESET */
+
+.reset-btn {
+    display: block;
+    margin: 12px auto 30px;
+    padding: 11px 25px;
+    background: var(--lavender);
+    border: 1px solid #e1d9f0;
+    border-radius: 30px;
+    color: var(--purple-dark);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.reset-btn:hover {
+    background: #ded5f0;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 10px;
+}
+
+footer p {
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #aaa4b5;
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    body {
+        padding: 18px 13px;
+    }
+
+    .hero {
+        padding-top: 42px;
+    }
+
+    .battle-area {
+        gap: 8px;
+        padding: 25px 8px;
+    }
+
+    .side-heading {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .hand-display {
+        height: 100px;
+    }
+
+    .hand-display svg {
+        width: 75px;
+        height: 75px;
+    }
+
+    .versus {
+        font-size: 10px;
+    }
+
+    .choices {
+        gap: 10px;
+    }
+
+    .choice-btn {
+        width: 31%;
+        height: 135px;
+    }
+
+    .choice-art {
+        height: 85px;
+    }
+
+    .choice-art svg {
+        width: 57px;
+        height: 57px;
+    }
+
+    .stats {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 360px) {
+    .scoreboard {
+        gap: 18px;
+    }
+
+    .stats {
+        gap: 30px;
+    }
+}

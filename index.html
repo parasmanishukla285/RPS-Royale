@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPS Royale | Rock Paper Scissors</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="topbar">
+            <a href="#" class="brand">RPS<span> ROYALE.</span></a>
+            <div class="game-label">PLAYER <span>VS</span> COMPUTER</div>
+        </header>
+
+        <section class="hero">
+            <p class="eyebrow">A LITTLE GAME OF CHANCE</p>
+            <h1>Make your <span>move</span></h1>
+            <p class="subtitle">Choose your move and see where luck takes you</p>
+        </section>
+
+        <section class="scoreboard">
+            <div class="score-card">
+                <span class="score-label">YOU</span>
+                <strong id="playerScore">0</strong>
+            </div>
+
+            <div class="score-divider">:</div>
+
+            <div class="score-card">
+                <span class="score-label">COMPUTER</span>
+                <strong id="computerScore">0</strong>
+            </div>
+        </section>
+
+        <section class="battle-area">
+
+            <div class="player-side">
+                <div class="side-heading">YOUR MOVE</div>
+
+                <div class="hand-display" id="playerDisplay">
+                    <span class="placeholder">?</span>
+                </div>
+
+                <p class="choice-name" id="playerChoiceName">Waiting for you</p>
+            </div>
+
+            <div class="versus">VS</div>
+
+            <div class="player-side">
+                <div class="side-heading">COMPUTER'S MOVE</div>
+
+                <div class="hand-display" id="computerDisplay">
+                    <span class="placeholder">?</span>
+                </div>
+
+                <p class="choice-name" id="computerChoiceName">Waiting for you</p>
+            </div>
+
+        </section>
+
+        <section class="result-box" id="resultBox">
+            <h2 id="resultTitle">Ready to play?</h2>
+            <p id="resultMessage">Pick your move below to start the game.</p>
+        </section>
+
+        <section class="choices-section">
+
+            <p class="section-heading">CHOOSE YOUR MOVE</p>
+
+            <div class="choices">
+
+                <!-- ROCK -->
+                <button class="choice-btn" data-choice="rock" aria-label="Choose rock">
+                    <div class="choice-art">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <path d="M18 65 L25 36 L43 19 L70 25 L86 49 L81 73 L58 84 L31 80 Z"/>
+                            <path d="M25 36 L49 43 L70 25"/>
+                            <path d="M49 43 L58 84 M49 43 L31 80"/>
+                            <path d="M49 43 L86 49 L58 84"/>
+                            <path d="M25 36 L18 65"/>
+                        </svg>
+                    </div>
+                    <span>Rock</span>
+                </button>
+
+                <!-- PAPER -->
+                <button class="choice-btn" data-choice="paper" aria-label="Choose paper">
+                    <div class="choice-art">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <path d="M27 13 H62 L78 29 V87 H27 Z"/>
+                            <path d="M62 13 V29 H78"/>
+                            <path d="M39 45 H66 M39 56 H66 M39 67 H59"/>
+                        </svg>
+                    </div>
+                    <span>Paper</span>
+                </button>
+
+                <!-- SCISSORS -->
+                <button class="choice-btn" data-choice="scissors" aria-label="Choose scissors">
+                    <div class="choice-art">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <circle cx="29" cy="70" r="11"/>
+                            <circle cx="48" cy="78" r="11"/>
+                            <path d="M37 62 L76 18 L82 22 L51 68"/>
+                            <path d="M37 78 L76 18"/>
+                            <path d="M51 68 L82 22"/>
+                        </svg>
+                    </div>
+                    <span>Scissors</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-item">
+                <span id="wins">0</span>
+                <p>WINS</p>
+            </div>
+
+            <div class="stat-item">
+                <span id="losses">0</span>
+                <p>LOSSES</p>
+            </div>
+
+            <div class="stat-item">
+                <span id="draws">0</span>
+                <p>DRAWS</p>
+            </div>
+
+        </section>
+
+        <button class="reset-btn" id="resetBtn">Reset Game</button>
+
+        <footer>
+            <p>MADE FOR A LITTLE FRIENDLY COMPETITION.</p>
+        </footer>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
